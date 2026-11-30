@@ -29,7 +29,7 @@ const SERIES = [
     slug: "seoul-boundary",
     title: "서울-경계",
     year: "2026",
-    description: "변화하는 계절의 경계, 빛과 그림자의 경계, 건물 안과 밖의 경계, 표층적인 것 너머, 변화하는 모든 것의 경계를 담습니다.",
+    description: "변화하는 계절의 경계, 빛과 그림자의 경계, 안과 밖의 경계, 표층적인 것 너머, 변화하는 모든 것들의 경계를 주목하려고 합니다.",
     cover: "KakaoTalk_261123_203105.jpeg",
     photos: ["KakaoTalk_261123_203105.jpeg", "1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg", "6.jpeg"],
   },
