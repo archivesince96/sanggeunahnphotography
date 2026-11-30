@@ -19,7 +19,7 @@
 const SITE = {
   name: "SanggeunAhn photography.com",                     // 사이트 이름 (왼쪽 위)
   about:                                // About 페이지 소개글 (줄바꿈은 \n)
-    "사진가 소개를 여기에 적어주세요.\n작업하는 주제, 활동 지역, 전시 이력 등을 간단히 적으면 좋습니다.",
+    "Archived since 2020.\n Currently in Seoul.",
   email: "asg7924@pigeon.co.kr",                            // 연락 이메일 (비워두면 표시 안 함)
   instagram: "",                        // 인스타그램 아이디 (비워두면 표시 안 함)
 };
