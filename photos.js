@@ -17,42 +17,14 @@
 // ============================================================
 
 const SITE = {
-  name: "MY NAME",                     // 사이트 이름 (왼쪽 위)
+  name: "SanggeunAhn photography.com",                     // 사이트 이름 (왼쪽 위)
   about:                                // About 페이지 소개글 (줄바꿈은 \n)
     "사진가 소개를 여기에 적어주세요.\n작업하는 주제, 활동 지역, 전시 이력 등을 간단히 적으면 좋습니다.",
-  email: "",                            // 연락 이메일 (비워두면 표시 안 함)
+  email: "asg7924@pigeon.co.kr",                            // 연락 이메일 (비워두면 표시 안 함)
   instagram: "",                        // 인스타그램 아이디 (비워두면 표시 안 함)
 };
 
 const SERIES = [
-  {
-    slug: "sample-sea",
-    title: "샘플 시리즈 — 바다",
-    year: "2026",
-    description:
-      "변화하는 계절의 경계, 변화하는 사람 마음의 경계, 안과 밖의 경계 속의 시선을 저는 주목합니다.",
-    cover: "01.svg",
-    photos: ["01.svg", "02.svg", "03.svg", "04.svg", "05.svg", "06.svg"],
-  },
-  {
-    slug: "sample-city",
-    title: "샘플 시리즈 — 도시",
-    year: "2025",
-    description: "샘플 설명입니다. 내 사진과 설명으로 바꿔주세요.",
-    cover: "01.svg",
-    photos: [
-      { file: "01.svg", caption: "사진마다 짧은 설명을 붙일 수도 있습니다." },
-      "02.svg", "03.svg", "04.svg", "05.svg",
-    ],
-  },
-  {
-    slug: "sample-people",
-    title: "샘플 시리즈 — 사람",
-    year: "2024",
-    description: "샘플 설명입니다.",
-    cover: "01.svg",
-    photos: ["01.svg", "02.svg", "03.svg", "04.svg"],
-  },
   {
     slug: "seoul-boundary",
     title: "서울-경계",
