@@ -53,4 +53,12 @@ const SERIES = [
     cover: "01.svg",
     photos: ["01.svg", "02.svg", "03.svg", "04.svg"],
   },
+  {
+    slug: "seoul-boundary",
+    title: "서울-경계",
+    year: "2026",
+    description: "변화하는 계절의 경계, 변화하는 사람 마음의 경계, 안과 밖의 경계 속의 시선을 저는 주목합니다.",
+    cover: "KakaoTalk_261123_203105.jpeg",
+    photos: ["KakaoTalk_261123_203105"],
+  },
 ];
