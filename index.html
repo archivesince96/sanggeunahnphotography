@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#/" class="brand" id="site-name"></a>
+    <nav>
+      <a href="#/" data-nav="works">Works</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lb-close" aria-label="닫기">×</button>
+    <button class="lb-prev" aria-label="이전">‹</button>
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption><span id="lb-caption"></span><span id="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-next" aria-label="다음">›</button>
+  </div>
+
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
